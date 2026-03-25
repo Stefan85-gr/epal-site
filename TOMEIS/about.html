@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title>Τομείς</title>
+<link rel="stylesheet" href="tomeis.css">
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">ΕΠΑΛ</h2>
+    <ul>
+        <li><a href="TOMEIS_EIDIKOTITES-EPAL.html">Αρχική</a></li>
+        <li><a href="about.html" class="active">Τομείς</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+    </ul>
+    <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<header>
+    <h1>Τομείς & Ειδικότητες</h1>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>💻 Πληροφορική</h2>
+        <a href="software.html" class="btn">Δες ειδικότητα</a>
+    </div>
+
+    <div class="card">
+        <h2>⚡ Ηλεκτρολογία</h2>
+        <a href="electrical.html" class="btn">Δες ειδικότητα</a>
+    </div>
+
+    <div class="card">
+        <h2>🔧 Μηχανολογία</h2>
+        <a href="vehicle.html" class="btn">Δες ειδικότητα</a>
+    </div>
+
+</div>
+
+<script>
+function toggleDarkMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>

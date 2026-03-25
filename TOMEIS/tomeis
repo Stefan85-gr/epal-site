@@ -1,0 +1,23 @@
+<style>
+   body {
+	   font-family:Arial;
+	   font-size:12px;
+	   background-color:a3a375;
+}
+h1 {
+	font-family:black;
+	color:#0000ff;
+}
+h2 {
+	color:black;
+	background-color:ffcc00;
+}
+ul li {
+       font size:20px;
+}
+img {
+    height:220px;
+    vertical-align:middle;
+}
+</style>	
+	

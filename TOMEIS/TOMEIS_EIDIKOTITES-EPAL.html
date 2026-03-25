@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title>ΕΠΑΛ</title>
+<link rel="stylesheet" href="tomeis.css">
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">ΕΠΑΛ</h2>
+    <ul>
+        <li><a href="index.html" class="active">Αρχική</a></li>
+        <li><a href="about.html">Τομείς</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+    </ul>
+    <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<header>
+    <h1>Καλώς ήρθατε στο ΕΠΑΛ</h1>
+	<img src="goustarw_epal.jpg" class="main-img">
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>💻 Πληροφορική</h2>
+        <a href="software.html" class="btn">Μάθε περισσότερα</a>
+    </div>
+
+    <div class="card">
+        <h2>⚡ Ηλεκτρολογία</h2>
+        <a href="electrical.html" class="btn">Μάθε περισσότερα</a>
+    </div>
+
+    <div class="card">
+        <h2>🔧 Μηχανολογία</h2>
+        <a href="vehicle.html" class="btn">Μάθε περισσότερα</a>
+    </div>
+
+</div>
+
+<script>
+function toggleDarkMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
